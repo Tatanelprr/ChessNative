@@ -1,0 +1,7 @@
+node_modules/
+npm-debug.log*
+client/.expo/
+client/dist/
+.env
+.DS_Store
+Thumbs.db
