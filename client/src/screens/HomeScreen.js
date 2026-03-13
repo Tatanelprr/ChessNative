@@ -30,6 +30,9 @@ export default function HomeScreen({ navigation }) {
       <TouchableOpacity style={s.btn} onPress={handleCreate}>
         <Text style={s.btnText}>Créer une partie</Text>
       </TouchableOpacity>
+      <TouchableOpacity style={[s.btn, s.btnLocal]} onPress={() => navigation.navigate('LocalGame')}>
+        <Text style={s.btnText}>⚔ Jouer en local</Text>
+      </TouchableOpacity>
       <Text style={s.or}>— ou —</Text>
       <TextInput
         style={s.input}
@@ -52,6 +55,7 @@ const s = StyleSheet.create({
   title: { fontSize: 48, color: '#fff', marginBottom: 40, fontWeight: 'bold' },
   btn: { backgroundColor: '#4CAF50', padding: 16, borderRadius: 12, width: '100%', alignItems: 'center', marginBottom: 12 },
   btnSecondary: { backgroundColor: '#2196F3' },
+  btnLocal: { backgroundColor: '#9C27B0' },
   btnText: { color: '#fff', fontSize: 18, fontWeight: '600' },
   or: { color: '#aaa', marginVertical: 16 },
   input: { borderWidth: 1, borderColor: '#555', borderRadius: 12, padding: 14, width: '100%', color: '#fff', fontSize: 20, textAlign: 'center', marginBottom: 12, backgroundColor: '#16213e' },
